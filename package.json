@@ -4,7 +4,7 @@
 	"publisher": "Kaosc",
 	"description": "A dark theme that's easy on the eyes for VS Code.",
 	"icon": "assets/logo.png",
-	"version": "0.4.4",
+	"version": "0.4.5",
 	"repository": {
 		"url": "https://github.com/Kaosc/Hyle"
 	},
