@@ -1,5 +1,5 @@
 # | Hyle
-![image description](/assets/preview-hyle-night-night.png)
+![image description](/assets/hyle.png)
 
 # | Hyle Bright
-![image description](/assets/preview-hyle.png)
+![image description](/assets/hyle-bright.png)
